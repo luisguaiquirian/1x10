@@ -1,0 +1,414 @@
+*
+{
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+body
+{
+	margin: 0%;
+	padding: 0%;
+
+}
+
+.main_container
+{
+	width: 100%;
+	margin-right: -100px;
+}
+
+.texto_justificado
+{
+	text-align: justify;
+}
+
+.texto_centrado
+{
+	text-align: center;
+}
+
+.oculto
+{
+	display: none
+}
+
+.letras_blancas
+{
+	color: white;
+}
+
+.cursiva
+{
+	font-style: italic;
+}
+
+.separado-arriba
+{
+	padding-top: 3%; 
+}
+
+.separado_derecha
+{
+	margin-right: 3%;
+}
+
+.separado_izquierda
+{
+	margin-left: 3%;
+}
+
+.separado_abajo
+{
+	margin-bottom: 3%;
+}
+
+.texto_agrandado
+{
+	font-size: 17px;
+}
+.sangria
+{
+	text-indent: 3em;
+}
+/*============================== REDES SOCIALES ===========================================================*/
+
+.lista_redes_sociales
+{
+	list-style-type: none;
+	margin-left: 0;
+	left: 0;
+	padding-left: 0;
+	position: fixed;
+	margin-top: 200px;
+}
+	
+
+.lista_redes_sociales > .facebook
+{
+	background-color: #337ab7;
+	color: white;
+	width: 100%;
+}
+
+/*======== Menú de la página ====================*/
+.menu
+{
+	background-color: #Bf2121;
+	width: 100%;
+}
+.navbar-light .navbar-nav .open > .nav-link, .navbar-light .navbar-nav .active > .nav-link, .navbar-light .navbar-nav .nav-link.open, .navbar-light .navbar-nav .nav-link.active 
+{
+	color: white;
+}
+.navbar-light .navbar-nav .nav-link 
+{
+	color: white;
+}
+.navbar-light .navbar-nav .nav-link:focus, .navbar-light .navbar-nav .nav-link:hover 
+{
+	color: white;
+}
+
+
+/* ================================================ */
+
+/*================= Carrusel ====================*/
+
+.div_carrousel
+{
+	width: 100%;
+}
+
+.img_carrousel
+{
+	width: 100%;
+	height: 472px;
+}
+
+/* ==========================================// */
+
+/* =============== Últimas Noticias ================================ */
+.ultimas_noticias
+{
+	background-color: #Bf2121;
+	padding: 8% 0%;
+}
+
+.ultimas_noticias h1
+{
+	color: white;
+}
+
+.subrayado
+{
+	/* subrayado */
+	position: relative; 
+	text-decoration: none;
+}
+
+.subrayado:before
+{
+	/* subrayado */
+	content: ""; 
+	position: absolute; 
+	width: 100%; 
+	height: 4px; 
+	bottom: 0; 
+	left: 0; 
+	border-radius: 5px;
+	background-color: #FFFFFF; 
+	visibility: hidden; 
+	transform: scaleX(0); 
+	transition: 0.3s ease-out;
+}
+
+.subrayado:hover:before
+{ 
+	/* subrayado */
+	visibility: visible; 
+	transform: scaleX(1); 
+}
+
+.titulo_thumbnail
+{
+	color: black;
+}
+
+.btn-outline-purple {
+  color: purple;
+  background-image: none;
+  background-color: transparent;
+  border-color: purple;
+}
+
+.btn-outline-purple:hover {
+  color: #fff;
+  background-color: purple;
+  border-color: purple;
+}
+
+.btn-outline-purple:focus, .btn-outline-purple.focus {
+  -webkit-box-shadow: 0 0 0 2px rgba(91, 2, 222, 0.5);
+          box-shadow: 0 0 0 2px rgba(91, 2, 222, 0.5);
+}
+
+.btn-outline-purple.disabled, .btn-outline-purple:disabled {
+  color: purple;
+  background-color: transparent;
+}
+
+.btn-outline-purple:active, .btn-outline-purple.active,
+.show > .btn-outline-purple.dropdown-toggle {
+  color: #fff;
+  background-color: purple;
+  border-color: purple;
+}
+
+
+
+
+/* =========================================================== */
+
+/*==================== Misión Visión ================================= */
+
+.mision_vision
+{
+	padding: 8% 0%;
+	background-color: #d98723;
+	color: white;
+}
+
+/*======================================================================= */
+
+
+/*==================== Pefíl Alcalde ================================= */
+
+.perfil_alcalde
+{
+	padding: 8% 0%;
+	background-color: #FFFFFF;
+	color: black;
+}
+
+.subrayado_rojo
+{
+	/* subrayado_rojo */
+	position: relative; 
+	text-decoration: none;
+}
+
+.subrayado_rojo:before
+{
+	/* subrayado_rojo */
+	content: ""; 
+	position: absolute; 
+	width: 100%; 
+	height: 4px; 
+	bottom: 0; 
+	left: 0; 
+	border-radius: 5px;
+	background-color: #BF2121; 
+	visibility: hidden; 
+	transform: scaleX(0); 
+	transition: 0.3s ease-out;
+}
+
+.subrayado_rojo:hover:before
+{ 
+	/* subrayado_rojo */
+	visibility: visible; 
+	transform: scaleX(1); 
+}
+
+.img_circle_alcalde
+{
+	border-radius: 50%;
+	width: 18%;
+}
+
+/*======================================================================= */
+
+/* ======================== Croquis Cagua ================================*/
+
+.croquis_cagua
+{
+	padding: 8% 0%;
+	background-color: black;
+}
+
+/* =======================================================================*/
+
+/* ============================ servicios_generales ======================= */
+
+
+	.servicios_generales
+	{
+		padding: 8% 0%;
+		background-color: rgba(35,151,137,0.9);
+	}
+
+	.img_circle_servicios
+	{
+		border-radius: 50%;
+		width: 40%; 
+	}
+
+	.img_circle_servicios:hover
+	{
+		width: 45%;
+		transition-property: all;
+		transition-duration: .5s; 
+	}
+
+	.servicios_centrados
+	{
+		text-align: center;
+		color: white;
+		font-size: 20px;
+	}
+
+/* ==================================== DATOS DE INTERES ========================================*/
+	
+	.subrayado_gris
+{
+	/* subrayado_gris */
+	position: relative; 
+	text-decoration: none;
+}
+
+.subrayado_gris:before
+{
+	/* subrayado_gris */
+	content: ""; 
+	position: absolute; 
+	width: 100%; 
+	height: 4px; 
+	bottom: 0; 
+	left: 0; 
+	border-radius: 5px;
+	background-color: lightgray; 
+	visibility: hidden; 
+	transform: scaleX(0); 
+	transition: 0.3s ease-out;
+}
+
+.subrayado_gris:hover:before
+{ 
+	/* subrayado_rojo */
+	visibility: visible; 
+	transform: scaleX(1); 
+}
+
+/*
+
+
+/*============================= FOOTER =================================== */
+
+.footer_recibo
+{
+	padding: 3% 0%;
+	background-color: #Bf2121;	
+	color: white;
+	position: fixed;
+	bottom:0px;
+  left:0px;
+  right:0px;
+  margin-bottom:0px;
+}
+
+.footer
+{
+	padding: 3% 0%;
+	background-color: #Bf2121;	
+	color: white;
+}
+
+.links_footer
+{
+	color: white;
+	padding: 0% 1%;
+}
+
+.links_footer:hover
+{
+	color: white;
+}
+
+.links_footer:focus
+{
+	color: white;
+}
+
+	
+/* ========================================================================= */
+
+/* =========================== Imágenes Sitios Hístoricos =============================== */
+
+
+.img_sitios_h{
+	width: 40%;
+	border: 1px solid white;
+	transition-property: all;
+	transition-duration: .3s;
+}
+
+.img_sitios_h:hover
+{
+	border: 3px solid #BF2121;
+	width: 45%;
+}
+
+.titulo_imagen
+{
+	padding-top: 2%;
+	padding-bottom: 1%;
+}
+
+/* ============================ Imagénes vista eventos======================================= */
+
+.img_evento
+{
+	width: 80%;
+	height: 300px;
+}

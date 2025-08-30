@@ -1,0 +1,126 @@
+/* CSS Document */
+
+/* navbar */  
+
+.row {
+  padding-bottom: 5px;
+}
+
+ .txform {
+  font-size: 12px;
+  padding-left: 15px;
+  padding-right: 0px;
+ }
+
+ .txPrim {
+  font-size: 9px;
+  padding-left: 15px;
+  padding-right: 0px;
+ }
+ .navbar-default {  
+  background:#860000;
+  border-color: #860000;  
+  border-radius: 0px 0px 0px 0px;
+  -moz-border-radius: 0px 0px 0px 0px;
+  -webkit-border-radius: 0px 0px 0px 0px;
+  background: linear-gradient(to bottom, rgba(140,38,38,1) 0%, rgba(171,0,0,1) 100%);/* W3C */
+ } 
+
+.navbar-default .navbar-brand {
+  text-shadow: 0 2px 2px rgba(0,0,0, .7);
+}
+
+ .navbar-default .navbar-nav > li > a {
+  text-shadow: 0 2px 2px rgba(0,0,0, .7);
+ }
+ 
+.amcharts-graph-graph2 .amcharts-graph-stroke {
+  stroke-dasharray: 4px 5px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  -webkit-animation: am-moving-dashes 1s linear infinite;
+  animation: am-moving-dashes 1s linear infinite;
+}
+
+@-webkit-keyframes am-moving-dashes {
+  100% {
+    stroke-dashoffset: -28px;
+  }
+}
+@keyframes am-moving-dashes {
+  100% {
+    stroke-dashoffset: -28px;
+  }
+}
+
+
+.panel-default > .panel-heading {
+  color: #FFF;
+  text-shadow: 0 2px 2px rgba(0,0,0, .7);
+  /*background-color: #c09853;*/
+  border-color: #c09853;
+  background: linear-gradient(to bottom, rgba(140,38,38,1) 0%, rgba(171,0,0,1) 100%);/* W3C */
+}
+
+.panel-body {
+  padding: 5px;
+}
+
+.modal-dialog {
+  margin-top: 5%;
+}
+
+.modal-header {
+  color: #FFF;
+  text-shadow: 0 2px 2px rgba(0,0,0, .7);
+  background: linear-gradient(to bottom, rgba(140,38,38,1) 0%, rgba(171,0,0,1) 100%);/* W3C */
+  border-color: #c09853;
+  -webkit-border-top-left-radius:5px;
+  -moz-border-radius-topleft:5px;
+  border-top-left-radius:5px;
+  -webkit-border-top-right-radius:5px;
+  -moz-border-radius-topright:5px;
+  border-top-right-radius:5px;    
+}
+
+.modal-footer {
+  color: #FFF;
+  text-shadow: 0 2px 2px rgba(0,0,0, .7);
+  background-color: #ccc;
+  border-color: #e5e5e5;
+  -webkit-border-bottom-right-radius:5px;
+  -moz-border-radius-bottomright:5px;
+  border-bottom-right-radius:5px;
+  -webkit-border-bottom-left-radius:5px;
+  -moz-border-radius-bottomleft:5px;
+  border-bottom-left-radius:5px;    
+}
+
+.formulario{
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.1;
+  color: darkred;
+}
+
+hr{
+  border: 1px solid #e5e5e5; height: 0;
+}
+
+.centrar
+{
+  text-align: center;
+}
+.sombra
+{
+ -webkit-box-shadow: 2px 4px 49px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 2px 4px 49px 0px rgba(0,0,0,0.75);
+box-shadow: 2px 4px 49px 0px rgba(0,0,0,0.75);
+}
+
+.sombra1
+{
+  -webkit-box-shadow: -1px 9px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: -1px 9px 5px 0px rgba(0,0,0,0.75);
+box-shadow: -1px 9px 5px 0px rgba(0,0,0,0.75);
+}
